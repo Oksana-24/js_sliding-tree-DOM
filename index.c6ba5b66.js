@@ -1,0 +1,2 @@
+function e(e){var t=e.target.nextElementSibling;t&&("none"===t.style.display||""===t.style.display?t.style.display="block":t.style.display="none")}document.querySelectorAll(".tree li").forEach(function(t){var n=t.querySelector("ul");n&&(n.style.display="block",t.childNodes.forEach(function(n){if(3===n.nodeType&&""!==n.textContent.trim()){var l=document.createElement("span");l.textContent=n.textContent,t.replaceChild(l,n),l.addEventListener("click",e)}}))});
+//# sourceMappingURL=index.c6ba5b66.js.map
